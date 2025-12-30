@@ -1,0 +1,7 @@
+name: csharp-apply-issue-crd
+description: A minimal C# Pulumi program
+runtime: dotnet
+config:
+  pulumi:tags:
+    value:
+      pulumi:template: csharp
